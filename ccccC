@@ -1,0 +1,40 @@
+CREATE DATABASE PARTS_PRICE;
+CREATE TABLE Parts(
+parts_id INT auto_increment PRIMARY KEY,
+Part varchar(50),
+Manufacturer varchar (50),
+Shop varchar (50),
+Province varchar (50),
+Price DECIMAL (10, 2),
+Warranty varchar (50)
+);
+INSERT INTO Parts (Part, Manufacturer, Shop, Province, Price, Warranty)
+VALUES
+('i5-12400', 'Intel', 'Wootware', 'Western Cape', '3663', '3'),
+('i5 12400', 'Intel', 'Dreamware Technology', ' KwaZulu-Natal', '3739', '3'),
+('i7 12700', 'Intel', 'Rebel Gaming', 'Western Cape', '6338', '3'),
+('i7-12700', 'Intel', 'Wootware', 'Western Cape', '6233', '3'),
+('i9-14900', 'Intel', 'Wootware', 'Western Cape', '11099', '3'),
+('i9-14900', 'Intel', 'Evetech', 'Gauteng', '12200', '3'),
+('R5 7600', 'AMD', 'Rebel Gaming', 'Western Cape', '4189', '3'),
+('R5 7600', 'AMD', 'Wootware', 'Western Cape', '3999', '3'),
+('R7 7700', 'AMD', 'Vanguard', 'Gauteng', '7709', '3'),
+('R7 7700', 'AMD', 'Wootware', 'Western Cape', '6472', '3'),
+('RTX 5070 12GB', 'Palit', 'Evetech', 'Gauteng', '11999', '3'),
+('RTX 5070 12GB', 'Zotac', 'Wootware', 'Western Cape', '13999', '3'),
+('RX 7700 XT 12GB', 'ASUS', 'Wootware', 'Western Cape', '15455', '3'),
+('RX 7700 XT 12GB', 'ASUS', 'Rebel Gaming', 'Western Cape', '15323', '3'),
+('128GB SSD', 'DATO', 'HI-CORP', 'Gauteng', '449', '3'),
+('128GB SSD M.2', 'Patriot', 'Wootware', 'Western Cape', '677', '3'),
+('B660 Motherboard', 'GIGABYTE', 'Rebel Gaming', 'Western Cape', '3959', '3'),
+('B660 Motherboard', 'GIGABYTE', 'Wootware', 'Western Cape', '3938', '3'),
+('Z790 Motherboard', 'ASUS TUF', 'Rebel Gaming', 'Western Cape', '6702', '3'),
+('Z790 Motherboard', 'ASUS TUF', 'Wootware', 'Western Cape', '5963', '3'),
+('B550 Motherboard', 'ASRock', 'Evetech', 'Gauteng', '2799', '3'),
+('B550 Motherboard', 'ASUS TUF', 'Wootware', 'Western Cape', '2799', '3'),
+('X670 Motherboard', 'GIGABYTE', 'Rebel Gaming', 'Western Cape', '6036', '3'),
+('X670 Motherboard', 'GIGABYTE', 'Wootware', 'Western Cape', '6599', '3'),
+(
+
+
+
